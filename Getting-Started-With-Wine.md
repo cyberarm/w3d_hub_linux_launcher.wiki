@@ -2,7 +2,10 @@
 Install `wine` and `winetricks` from your package manager. The Launcher will auto detect the system-wide wine installation.
 
 > \[!IMPORTANT]
-> `d3dcompiler_47` **MUST** be installed, either through winetricks or your wine manager otherwise games **WILL** crash immediately after launching.
+> ### 
+> The Direct 3D Shader Compiler **MUST** be installed otherwise games **WILL** crash immediately after launching.
+>
+>  It can be installed through the winetricks tool or your wine manager.
 >
 > For example: `WINEPREFIX="PREFIX_PATH" winetricks d3dcompiler_47`
 >
