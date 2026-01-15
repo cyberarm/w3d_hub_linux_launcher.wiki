@@ -1,10 +1,12 @@
+# Most Distributions
+Install `wine` and `winetricks` from your package manager. The Launcher will auto detect the system-wide wine installation.
+
 > \[!IMPORTANT]
 > `d3dcompiler_47` **MUST** be installed, either through winetricks or your wine manager otherwise games **WILL** crash immediately after launching.
 >
 > For example: `WINEPREFIX="PREFIX_PATH" winetricks d3dcompiler_47`
-
-# Most Distributions
-Install `wine` and `winetricks` from your package manager. The Launcher will auto detect the system-wide wine installation.
+>
+> Bottles Gaming bottle template includes it by default.
 
 # Bazzite and Bazzite-like
 Bazzite doesn't offer a system-wide wine installation and recommends using a wine manager such as Lutris, Bottles, etc.
