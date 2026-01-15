@@ -28,6 +28,6 @@ Navigate Up One Level to Get Wine Prefix Path
 
 Update Launcher's Wine Settings
 
-<img width="1280" height="861" alt="Screenshot From 2026-01-14 12-35-34" src="https://github.com/user-attachments/assets/30e3a10e-e2be-4466-bba8-a6db1fec2497" />
+<img alt="Screenshot From 2026-01-14 12-35-34" src="https://github.com/user-attachments/assets/30e3a10e-e2be-4466-bba8-a6db1fec2497" />
 
 ...
