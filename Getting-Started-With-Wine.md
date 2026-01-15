@@ -1,5 +1,5 @@
 > \[!IMPORTANT]
-> `d3dcompiler_47` **MUST** be installed, either through winetricks or you wine manager otherwise games **WILL** crash immediately after launching.
+> `d3dcompiler_47` **MUST** be installed, either through winetricks or your wine manager otherwise games **WILL** crash immediately after launching.
 >
 > For example: `WINEPREFIX="PREFIX_PATH" winetricks d3dcompiler_47`
 
