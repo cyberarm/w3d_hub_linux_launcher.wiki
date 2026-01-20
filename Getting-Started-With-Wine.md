@@ -56,6 +56,11 @@ Update Launcher's Wine Settings
 
 ...
 
-# Issues
+# Known Issues
 ## Game instantly closes when entering an aircraft
 Your wine version doesn't implement `__std_smf_hypot3f`, use a newer version of wine.
+
+## Game instantly crashes at start up
+You probably don't have the DirectX Shader Compiler installed. See Important note at top of page.
+
+Install `d3dcompiler_47` through your wine manager or winetricks.
