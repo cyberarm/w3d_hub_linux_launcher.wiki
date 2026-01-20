@@ -55,3 +55,7 @@ Update Launcher's Wine Settings
 <img alt="Screenshot From 2026-01-14 12-35-34" src="https://github.com/user-attachments/assets/30e3a10e-e2be-4466-bba8-a6db1fec2497" />
 
 ...
+
+# Issues
+## Game instantly closes when entering an aircraft
+Your wine version doesn't implement `__std_smf_hypot3f`, use a newer version of wine.
