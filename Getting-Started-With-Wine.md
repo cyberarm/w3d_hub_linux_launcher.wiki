@@ -64,3 +64,6 @@ Your wine version doesn't implement `__std_smf_hypot3f`, use a newer version of 
 You probably don't have the DirectX Shader Compiler installed. See Important note at top of page.
 
 Install `d3dcompiler_47` through your wine manager or winetricks.
+
+## Game colors are washed out or otherwise off
+Install `dxvk` through your wine manager or winetricks, if your GPU supports vulkan.
