@@ -11,7 +11,7 @@ Install `wine` and `winetricks` from your package manager. The Launcher will aut
 >
 > Bottles Gaming bottle template includes it by default.
 
-# [Bazzite and Bazzite-like](Getting-Started-With-Wine)
+# [Bazzite and Bazzite-like](Getting-Started-With-Wine:-Bazzite-and-Bazzite‐like)
 Bazzite doesn't offer a system-wide wine installation and recommends using a wine manager such as Lutris, Bottles, etc.
 
 # Known Issues
