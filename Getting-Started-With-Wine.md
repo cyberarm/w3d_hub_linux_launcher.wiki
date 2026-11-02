@@ -14,8 +14,6 @@ Install `wine` and `winetricks` from your package manager. The Launcher will aut
 # [Bazzite and Bazzite-like](Getting-Started-With-Wine)
 Bazzite doesn't offer a system-wide wine installation and recommends using a wine manager such as Lutris, Bottles, etc.
 
-...
-
 # Known Issues
 ## Game instantly closes when entering an aircraft
 Your wine version doesn't implement `__std_smf_hypot3f`, use a newer version of wine.
@@ -27,3 +25,5 @@ Install `d3dcompiler_47` through your wine manager or winetricks.
 
 ## Game colors are washed out or otherwise off
 Install `dxvk` through your wine manager or winetricks, if your GPU supports vulkan.
+
+Try setting down anti-aliasing in settings.
